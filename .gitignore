@@ -1,0 +1,6 @@
+.stack-work/
+music-brainz.sqlite
+music-brainz.json
+artists.json
+.vscode/
+*~
